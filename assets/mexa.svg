@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="340" viewBox="0 0 1280 340">
+<defs>
+ <linearGradient id="bg"><stop stop-color="#131518"/><stop offset="1" stop-color="#1b262c"/></linearGradient>
+ <linearGradient id="fill" x2="0" y2="1"><stop stop-color="#60e6f3" stop-opacity=".29"/><stop offset="1" stop-color="#60e6f3" stop-opacity="0"/></linearGradient>
+ <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" stroke="#30434c" fill="none"/></pattern>
+ <path id="curve" d="M650 225L720 225 772 152 817 191 874 70 970 242 1040 132 1088 190 1160 98 1280 98"/>
+</defs>
+<rect width="1280" height="340" rx="22" fill="url(#bg)"/>
+<rect x="650" y="0" width="630" height="340" rx="22" fill="url(#grid)"/>
+<path d="M650 225L720 225 772 152 817 191 874 70 970 242 1040 132 1088 190 1160 98 1280 98V340H650Z" fill="url(#fill)"/>
+<use href="#curve" stroke="#60e6f3" stroke-width="5" stroke-linejoin="round" fill="none"/>
+<g fill="#131518" stroke="#60e6f3" stroke-width="5"><circle cx="874" cy="70" r="9"/><circle cx="970" cy="242" r="9"/><circle cx="1160" cy="98" r="9"/></g>
+<g font-family="Segoe UI,Arial,sans-serif"><text x="66" y="80" fill="#60e6f3" font-size="21" font-weight="600" letter-spacing="4">WINDOWS x64   /   0.62</text>
+<text x="57" y="210" font-size="136" font-weight="800" fill="#f3f4f5" letter-spacing="6">MEXA</text>
+<text x="66" y="276" font-size="30" fill="#c6d1d8">Мониторинг и диагностика ПК</text></g></svg>
