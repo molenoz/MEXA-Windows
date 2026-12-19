@@ -2,9 +2,9 @@
 
 <div align="center">
 
-**[↓ Скачать MEXA 0.7 для Windows](https://github.com/molenoz/MEXA-Windows/releases/download/v0.7-build.5/MEXA-0.7-x64.zip)**　 · 　[Установка](#установка)　 · 　[Галерея](#галерея)
+**[↓ Скачать MEXA 0.7 для Windows](https://github.com/molenoz/MEXA-Windows/releases/download/v0.7-build.6/MEXA-0.7-x64.zip)**　 · 　[Установка](#установка)　 · 　[Галерея](#галерея)
 
-Бесплатно, без регистрации и ключа активации. **[Сборка 5](https://github.com/molenoz/MEXA-Windows/releases/tag/v0.7-build.5)** · Windows x64 · .NET Framework 4.8
+Бесплатно, без регистрации и ключа активации. **[Сборка 6](https://github.com/molenoz/MEXA-Windows/releases/tag/v0.7-build.6)** · Windows x64 · .NET Framework 4.8
 
 </div>
 
@@ -53,6 +53,10 @@ https://github.com/user-attachments/assets/00bd498e-68dc-410a-bb71-ba03f02824c3
 </td></tr></table>
 
 Прицел располагается по центру выбранного монитора и остаётся видимым на рабочем столе до отключения. Используйте оконный режим или окно без рамки. Учитывайте правила конкретной игры.
+
+### Сборка 6 · 19 декабря 2026
+
+Обновлены раздел «Накопители» и анализ пространства. Используйте ссылку на скачивание вверху страницы. Встроенная проверка обновлений может пропустить этот выпуск.
 
 ### Что изменилось в сборке 5
 
@@ -221,8 +225,8 @@ MEXA усредняет FPS и время кадра за 250 мс. Для 1% Lo
 
 При обновлении закройте MEXA через значок в трее. Не смешивайте файлы разных версий.
 
-1. Откройте [релиз 0.7](https://github.com/molenoz/MEXA-Windows/releases/tag/v0.7-build.5) и скачайте **MEXA-0.7-x64.zip**. Автоматические архивы GitHub «Source code» содержат только материалы этой страницы.
-2. [Проверьте архив](https://github.com/molenoz/MEXA-Windows/releases/tag/v0.7-build.5) и распакуйте его целиком в новую папку. Оставьте библиотеки и папку Tools рядом с Mexa.exe.
+1. Откройте [релиз 0.7](https://github.com/molenoz/MEXA-Windows/releases/tag/v0.7-build.6) и скачайте **MEXA-0.7-x64.zip**. Автоматические архивы GitHub «Source code» содержат только материалы этой страницы.
+2. [Проверьте архив](https://github.com/molenoz/MEXA-Windows/releases/tag/v0.7-build.6) и распакуйте его целиком в новую папку. Оставьте библиотеки и папку Tools рядом с Mexa.exe.
 3. Запустите **Mexa.exe**. MEXA запрашивает права администратора и при отсутствии драйвера датчиков устанавливает PawnIO.
 
 **Требования:** Windows x64, .NET Framework 4.8. Для RGB нужен локальный SDK-сервер OpenRGB. Для вывода оверлея через RTSS установите RivaTuner Statistics Server. Доступность датчиков, управления вентиляторами и показаний батареи зависит от оборудования.
