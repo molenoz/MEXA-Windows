@@ -1,19 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="340" viewBox="0 0 1280 340">
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="460" viewBox="0 0 1440 460">
+<title>MEXA 0.7 — мониторинг и диагностика ПК</title>
 <defs>
- <linearGradient id="bg"><stop stop-color="#131518"/><stop offset="1" stop-color="#1b262c"/></linearGradient>
- <linearGradient id="fill" x2="0" y2="1"><stop stop-color="#60e6f3" stop-opacity=".29"/><stop offset="1" stop-color="#60e6f3" stop-opacity="0"/></linearGradient>
- <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" stroke="#30434c" fill="none"/></pattern>
- <path id="curve" d="M650 225L720 225 772 152 817 191 874 70 970 242 1040 132 1088 190 1160 98 1280 98"/>
+<radialGradient id="sky" cx="77%" cy="59%" r="62%"><stop stop-color="#b07987"/><stop offset=".23" stop-color="#375372"/><stop offset=".61" stop-color="#10273c"/><stop offset="1" stop-color="#080f1a"/></radialGradient>
+<linearGradient id="night"><stop stop-color="#080f1a"/><stop offset=".36" stop-color="#080f1a"/><stop offset=".65" stop-color="#080f1a" stop-opacity="0"/></linearGradient>
+<linearGradient id="road" x2="0" y2="1"><stop stop-color="#9d7688"/><stop offset="1" stop-color="#11172e"/></linearGradient>
+<pattern id="stars" width="187" height="129" patternUnits="userSpaceOnUse"><g fill="#a2e8ff"><circle cx="24" cy="68" r="1.5"/><circle cx="128" cy="82" r="1"/><circle cx="96" cy="8" r="1.4"/><circle cx="165" cy="35" r=".7"/></g></pattern>
+<clipPath id="frame"><rect width="1440" height="460" rx="26"/></clipPath>
 </defs>
-<rect width="1280" height="340" rx="22" fill="url(#bg)"/>
-<rect x="650" y="0" width="630" height="340" rx="22" fill="url(#grid)"/>
-<path d="M650 225L720 225 772 152 817 191 874 70 970 242 1040 132 1088 190 1160 98 1280 98V340H650Z" fill="url(#fill)"/>
-<use href="#curve" stroke="#60e6f3" stroke-width="5" stroke-linejoin="round" fill="none"/>
-<g fill="#131518" stroke="#60e6f3" stroke-width="5"><circle cx="874" cy="70" r="9"/><circle cx="970" cy="242" r="9"/><circle cx="1160" cy="98" r="9"/></g>
-<g font-family="Segoe UI,Arial,sans-serif"><text x="66" y="80" fill="#60e6f3" font-size="21" font-weight="600" letter-spacing="4">WINDOWS x64   /   БЕСПЛАТНО</text>
-<text x="57" y="210" font-size="136" font-weight="800" fill="#f3f4f5" letter-spacing="6">MEXA</text>
-<text x="66" y="276" font-size="30" fill="#c6d1d8">Мониторинг, диагностика и игры</text><rect x="492" y="130" width="104" height="62" rx="16" fill="#60e6f3"/>
-<text x="544" y="174" text-anchor="middle" font-size="38" font-weight="700" fill="#101c26">0.7</text>
-<g transform="translate(1030 258)"><rect width="214" height="52" rx="14" fill="#11222b" stroke="#387582"/>
-<g transform="translate(30 26)" stroke="#62ffb0" stroke-width="3"><path d="M-15 0H-5M5 0H15M0 -15V-5M0 5V15"/><circle r="1"/></g>
-<text x="60" y="33" font-weight="600" font-size="19" fill="#e1fafc">ИГРА + HUD</text></g></g></svg>
+<g clip-path="url(#frame)">
+<rect width="1440" height="460" fill="url(#sky)"/><rect width="1440" height="300" fill="url(#stars)"/>
+<circle cx="1120" cy="207" r="78" fill="#ffe2ae"/>
+<path d="M470 295L720 112 930 263 1020 219 1130 271 1290 132 1440 235V460H470" fill="#535273"/>
+<path d="M470 131L705 231 810 176 1088 315 1350 143 1440 201V460H470" fill="#243959"/>
+<path d="M704 232L810 176 930 236 832 204 845 221 799 197Z M1230 222L1350 143 1410 182 1355 165 1367 184 1338 167Z" fill="#85a6be"/>
+<path d="M400 156L1065 329 1440 207V460H400" fill="#0b1c31"/>
+<path d="M400 195L1065 329 1440 263V460H400" fill="#061321"/>
+<path d="M1056 324H1075L1440 460H670Z" fill="url(#road)"/>
+<path d="M1056 324L714 460H669Z M1075 324L1440 460H1398Z" fill="#5be8fc"/>
+<path d="M1065 340h2l1 13h-4z M1064 365h5l2 27h-10z M1060 407h12l4 53h-21z" fill="#ffcc91"/>
+<rect width="1440" height="460" fill="url(#night)"/>
+<g font-family="Segoe UI,Arial,sans-serif">
+<path d="M68 100L87 60 105 93 123 60 142 100" fill="none" stroke="#61e9fa" stroke-width="11" stroke-linejoin="round"/>
+<text x="169" y="91" fill="#77edff" font-size="23" letter-spacing="3" font-weight="700">WINDOWS x64   /   БЕСПЛАТНО</text>
+<text x="58" y="252" fill="#f3f8ff" font-size="158" font-weight="900" letter-spacing="3">MEXA</text>
+<rect x="559" y="157" width="108" height="65" rx="17" fill="#5ae3f5"/><text x="613" y="204" font-weight="800" text-anchor="middle" fill="#081624" font-size="42">0.7</text>
+<text x="68" y="325" font-size="43" fill="#f3f8ff" font-weight="700">Твой ПК. Всё на виду.</text>
+<text x="69" y="388" font-size="27" fill="#a7bed3">Мониторинг   /   Диагностика   /   Игры</text>
+</g></g></svg>
