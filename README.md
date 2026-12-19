@@ -1,16 +1,14 @@
-
-
-https://github.com/user-attachments/assets/00bd498e-68dc-410a-bb71-ba03f02824c3
-
 ![MEXA 0.7 для Windows x64](assets/mexa.svg)
 
 <div align="center">
 
-**[↓ Скачать MEXA 0.7 для Windows](https://github.com/molenoz/MEXA-Windows/releases/download/v0.7-build.3/MEXA-0.7-x64.zip)**　 · 　**https://github.com/user-attachments/assets/00bd498e-68dc-410a-bb71-ba03f02824c3**　 · 　[Установка](#установка)　 · 　[Галерея](#галерея)
+**[↓ Скачать MEXA 0.7 для Windows](https://github.com/molenoz/MEXA-Windows/releases/download/v0.7-build.3/MEXA-0.7-x64.zip)**　 · 　[Установка](#установка)　 · 　[Галерея](#галерея)
 
 Бесплатно, без регистрации и ключа активации. **[Сборка 3](https://github.com/molenoz/MEXA-Windows/releases/tag/v0.7-build.3)** · Windows x64 · .NET Framework 4.8
 
 </div>
+
+https://github.com/user-attachments/assets/00bd498e-68dc-410a-bb71-ba03f02824c3
 
 ## Что происходит с компьютером во время игры?
 
